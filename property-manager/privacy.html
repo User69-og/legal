@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Property Manager</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="site-header"><div><a href="../">Nirmit Pujara</a><span>Apps</span></div></header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Property Manager · Last updated 18 December 2026</p>
+
+    <p>
+      Property Manager is a private app used by one property owner and their family (see the
+      <a href="./">home page</a>). This policy explains what information the app handles and what it
+      does with it.
+    </p>
+
+    <h2>Information the app handles</h2>
+    <ul>
+      <li>
+        <strong>Property records that the owner types in:</strong> addresses, owner and tenant names and phone
+        numbers, agreement dates, rent amounts and payments, security deposits, utility bill details and
+        property-tax details.
+      </li>
+      <li>
+        <strong>Agreement documents</strong> that the owner chooses to attach (PDFs or images).
+      </li>
+      <li>
+        <strong>A device token</strong> for each Android phone running the app, used only to send reminder
+        notifications to that phone.
+      </li>
+      <li>
+        <strong>A Google Drive access token</strong>, described below.
+      </li>
+    </ul>
+    <p>The app does not collect analytics, advertising identifiers or location data.</p>
+
+    <h2>Where the information is stored</h2>
+    <p>
+      Property records are kept on each device that uses the app and are synced between those devices through
+      the owner’s own Google Cloud (Firebase) project. Agreement documents are stored in the owner’s own
+      Google Drive. All of this sits on Google’s infrastructure under the owner’s control; the app has no
+      separate server and nobody else operates a copy of the data.
+    </p>
+
+    <h2>Google user data and Google Drive</h2>
+    <p>
+      The owner signs in with Google once so the app can use Google Drive. The app requests only the
+      <code>drive.file</code> permission (“See, edit, create, and delete only the specific Google Drive files
+      you use with this app”). This means the app can create, read and delete only the files and the folder
+      (“Property Manager Documents”) that it created itself. It cannot see, read or change any other file in
+      the owner’s Drive.
+    </p>
+    <p>
+      To let the family’s other devices upload and open documents without signing in again, the resulting
+      access token is stored in the owner’s Firebase project alongside the property records. It is used only
+      to upload, open and delete the app’s own documents.
+    </p>
+    <p>
+      The app’s use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User
+      Data Policy</a>, including the Limited Use requirements.
+    </p>
+
+    <h2>How the information is used and shared</h2>
+    <ul>
+      <li>It is used only to run the app: showing records, calculating reminders and reports, and syncing devices.</li>
+      <li>It is not sold, rented, used for advertising, or used to train any AI or machine-learning model.</li>
+      <li>It is not shared with anyone other than the owner and the family members they give the app to, apart from Google itself as the provider of Drive and Firebase.</li>
+      <li>No person at the developer’s end reads the owner’s records or documents.</li>
+    </ul>
+
+    <h2>Keeping and deleting information</h2>
+    <p>
+      Information is kept until the owner deletes it. Records can be deleted inside the app, and documents can
+      be deleted from the “Property Manager Documents” folder in Google Drive. Google Drive access can be
+      withdrawn at any time at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; after that the
+      app can no longer reach Drive.
+    </p>
+
+    <h2>Security</h2>
+    <p>
+      Data is held on Google’s infrastructure, which encrypts it in transit and at rest. The app is shared
+      only with the owner’s family; the owner is responsible for who they give it to.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>If the app’s handling of information changes, this page will be updated and the date above changed.</p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions or requests about this policy can be sent to the developer, Nirmit Pujara, through
+      <a href="https://github.com/User69-og">github.com/User69-og</a>.
+    </p>
+
+    <nav>
+      <a href="./">Home</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </main>
+  <footer>© 2026 Nirmit Pujara</footer>
+</body>
+</html>
